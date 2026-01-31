@@ -1,0 +1,1 @@
+{"alpha": 0.1, "gamma": 0.95, "epsilon_start": 1.0, "epsilon_end": 0.01, "rewards": "+10 / -10 / 0", "effectiveness": "92.6%", "robustness": "1.6%", "knowledge": 7979, "episodes": 200000}
